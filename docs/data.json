@@ -1,475 +1,129 @@
 {
-  "date": "28/12/2026",
+  "date": "29/12/2026",
   "summary": {
-    "fixtures": 12,
-    "analyzed": 12,
+    "fixtures": 3,
+    "analyzed": 3,
     "without_model": 0,
-    "coupons": 3,
-    "selected_matches": 12
+    "coupons": 1,
+    "selected_matches": 3
   },
   "matches": [
     {
       "div": "EC",
       "pays": "England",
       "ligue": "NATIONAL LEAGUE",
-      "date": "2026-12-28",
-      "heure": "15:00",
-      "dom": "Altrincham",
-      "ext": "Barrow",
-      "poisson": {
-        "score": "1-1",
-        "exact": 0.11640806580422255,
-        "draw": 0.24874726287276533,
-        "btts": 0.5822109661899882,
-        "mt1": 0.24696168994256917,
-        "mt2": 0.5170010955576373,
-        "egal": 0.2360372144997913
-      },
-      "dixon_coles": {
-        "score": "1-1",
-        "exact": 0.12921295304268704,
-        "draw": 0.2743570373496943,
-        "btts": 0.5950158534284526,
-        "mt1": 0.23886309895514815,
-        "mt2": 0.5061814660320425,
-        "egal": 0.254955435012807
-      }
-    },
-    {
-      "div": "EC",
-      "pays": "England",
-      "ligue": "NATIONAL LEAGUE",
-      "date": "2026-12-28",
-      "heure": "15:00",
-      "dom": "Carlisle",
-      "ext": "Hartlepool",
+      "date": "2026-12-29",
+      "heure": "19:00",
+      "dom": "Forest Green",
+      "ext": "Solihull",
       "poisson": {
         "score": "2-1",
-        "exact": 0.08756347960014493,
-        "draw": 0.1993999147267921,
-        "btts": 0.7066026482848352,
-        "mt1": 0.23294888858330706,
-        "mt2": 0.5730752250109135,
-        "egal": 0.19397588640577765
+        "exact": 0.08556314277172583,
+        "draw": 0.20006652852924758,
+        "btts": 0.718198307985739,
+        "mt1": 0.20349446728062634,
+        "mt2": 0.612404062468461,
+        "egal": 0.1841014702509123
       },
       "dixon_coles": {
         "score": "2-1",
-        "exact": 0.08756347960014493,
-        "draw": 0.21627348269546331,
-        "btts": 0.7150394322691709,
-        "mt1": 0.2277113050411202,
-        "mt2": 0.5658838599144596,
-        "egal": 0.20640483504441856
+        "exact": 0.08556314277172582,
+        "draw": 0.216592664423957,
+        "btts": 0.7264613759330936,
+        "mt1": 0.19861367778171904,
+        "mt2": 0.6052131679520136,
+        "egal": 0.19617315426626672
       }
     },
     {
       "div": "EC",
       "pays": "England",
       "ligue": "NATIONAL LEAGUE",
-      "date": "2026-12-28",
-      "heure": "15:00",
-      "dom": "Fylde",
-      "ext": "Gateshead",
-      "poisson": {
-        "score": "2-0",
-        "exact": 0.14314576028310824,
-        "draw": 0.19157193242945245,
-        "btts": 0.40975575800427844,
-        "mt1": 0.22664114741702265,
-        "mt2": 0.5305571157534764,
-        "egal": 0.2428017368295002
-      },
-      "dixon_coles": {
-        "score": "2-0",
-        "exact": 0.14314576028310824,
-        "draw": 0.2112170986828317,
-        "btts": 0.41957834113096804,
-        "mt1": 0.22065551082419615,
-        "mt2": 0.5221158333789776,
-        "egal": 0.25722865579682586
-      }
-    },
-    {
-      "div": "EC",
-      "pays": "England",
-      "ligue": "NATIONAL LEAGUE",
-      "date": "2026-12-28",
-      "heure": "15:00",
-      "dom": "Halifax",
-      "ext": "Scunthorpe",
-      "poisson": {
-        "score": "2-0",
-        "exact": 0.12558057449464008,
-        "draw": 0.13475167822566705,
-        "btts": 0.4579291183599757,
-        "mt1": 0.2375502862678619,
-        "mt2": 0.5498140549106658,
-        "egal": 0.2126356588214705
-      },
-      "dixon_coles": {
-        "score": "2-0",
-        "exact": 0.12558057449464008,
-        "draw": 0.14882354627096256,
-        "btts": 0.4649650523826235,
-        "mt1": 0.233166215056426,
-        "mt2": 0.543826859491538,
-        "egal": 0.22300692545203418
-      }
-    },
-    {
-      "div": "EC",
-      "pays": "England",
-      "ligue": "NATIONAL LEAGUE",
-      "date": "2026-12-28",
-      "heure": "15:00",
-      "dom": "Hornchurch",
-      "ext": "Boreham Wood",
+      "date": "2026-12-29",
+      "heure": "19:45",
+      "dom": "Boston Utd",
+      "ext": "Harrogate",
       "poisson": {
         "score": "0-1",
-        "exact": 0.14722187684804885,
-        "draw": 0.3064322823928811,
-        "btts": 0.39744929151137,
-        "mt1": 0.285015557166808,
-        "mt2": 0.40988024298080017,
-        "egal": 0.30510419985238985
+        "exact": 0.12553492951822182,
+        "draw": 0.2624690076482955,
+        "btts": 0.4843608858890662,
+        "mt1": 0.3965715977092567,
+        "mt2": 0.33186047184585904,
+        "egal": 0.27156793044488203
       },
       "dixon_coles": {
-        "score": "0-0",
-        "exact": 0.1496091244654479,
-        "draw": 0.335965748705375,
-        "btts": 0.4122160246676169,
-        "mt1": 0.2748747359065228,
-        "mt2": 0.39797622970185864,
-        "egal": 0.3271490343916165
+        "score": "1-1",
+        "exact": 0.13774928555043545,
+        "draw": 0.28977066784748096,
+        "btts": 0.49801171598865884,
+        "mt1": 0.3859697262371815,
+        "mt2": 0.32200659106417245,
+        "egal": 0.29202368269864404
       }
     },
     {
       "div": "EC",
       "pays": "England",
       "ligue": "NATIONAL LEAGUE",
-      "date": "2026-12-28",
-      "heure": "15:00",
-      "dom": "Sutton",
-      "ext": "Southend",
+      "date": "2026-12-29",
+      "heure": "19:45",
+      "dom": "Wealdstone",
+      "ext": "Eastleigh",
       "poisson": {
-        "score": "1-2",
-        "exact": 0.09929370730842384,
-        "draw": 0.20195094921054818,
-        "btts": 0.5563847246557196,
-        "mt1": 0.40580536517935045,
-        "mt2": 0.356577007841107,
-        "egal": 0.2376176269795424
+        "score": "1-1",
+        "exact": 0.09866677905951633,
+        "draw": 0.22397664369026601,
+        "btts": 0.6398673880922426,
+        "mt1": 0.3038025530228734,
+        "mt2": 0.4700687151905639,
+        "egal": 0.2261287317865609
       },
       "dixon_coles": {
         "score": "1-1",
-        "exact": 0.10456943901291224,
-        "draw": 0.22267642360950377,
-        "btts": 0.5667474618551974,
-        "mt1": 0.397847217616322,
-        "mt2": 0.3489979848097666,
-        "egal": 0.253154797573911
-      }
-    },
-    {
-      "div": "EC",
-      "pays": "England",
-      "ligue": "NATIONAL LEAGUE",
-      "date": "2026-12-28",
-      "heure": "15:00",
-      "dom": "Tamworth",
-      "ext": "Kidderminster",
-      "poisson": {
-        "score": "1-1",
-        "exact": 0.12579217226499548,
-        "draw": 0.2644700266304333,
-        "btts": 0.5271665198325186,
-        "mt1": 0.35933070507939946,
-        "mt2": 0.37621363465547614,
-        "egal": 0.26445566026512185
-      },
-      "dixon_coles": {
-        "score": "1-1",
-        "exact": 0.13962931121414499,
-        "draw": 0.2921443045287323,
-        "btts": 0.5410036587816683,
-        "mt1": 0.3490496094105363,
-        "mt2": 0.3657403565012081,
-        "egal": 0.285210034088253
-      }
-    },
-    {
-      "div": "EC",
-      "pays": "England",
-      "ligue": "NATIONAL LEAGUE",
-      "date": "2026-12-28",
-      "heure": "15:00",
-      "dom": "Woking",
-      "ext": "Yeovil",
-      "poisson": {
-        "score": "1-2",
-        "exact": 0.08994880106137458,
-        "draw": 0.17790862874784366,
-        "btts": 0.6722904199985147,
-        "mt1": 0.2513319197849117,
-        "mt2": 0.5511844370916643,
-        "egal": 0.19748364312342262
-      },
-      "dixon_coles": {
-        "score": "1-2",
-        "exact": 0.08994880106137458,
-        "draw": 0.19348990203390226,
-        "btts": 0.6800810566415441,
-        "mt1": 0.24635705285544385,
-        "mt2": 0.5446328936987256,
-        "egal": 0.2090100534458297
-      }
-    },
-    {
-      "div": "EC",
-      "pays": "England",
-      "ligue": "NATIONAL LEAGUE",
-      "date": "2026-12-28",
-      "heure": "15:00",
-      "dom": "Worthing",
-      "ext": "Aldershot",
-      "poisson": {
-        "score": "1-0",
-        "exact": 0.11797553008761241,
-        "draw": 0.23393470858890456,
-        "btts": 0.5054132522807563,
-        "mt1": 0.35529489555206545,
-        "mt2": 0.3868041187363958,
-        "egal": 0.2579009857115378
-      },
-      "dixon_coles": {
-        "score": "1-1",
-        "exact": 0.12350683039691285,
-        "draw": 0.2584135398387431,
-        "btts": 0.5176526679056757,
-        "mt1": 0.3462722242756119,
-        "mt2": 0.3774715888365264,
-        "egal": 0.27625618688786086
-      }
-    },
-    {
-      "div": "P1",
-      "pays": "Portugal",
-      "ligue": "PRIMEIRA LIGA",
-      "date": "2026-12-28",
-      "heure": "18:00",
-      "dom": "Maritimo",
-      "ext": "Sp Braga",
-      "poisson": {
-        "score": "0-1",
-        "exact": 0.1374993123319069,
-        "draw": 0.26474065091578836,
-        "btts": 0.45675168342184835,
-        "mt1": 0.27941519695501865,
-        "mt2": 0.44702785251771016,
-        "egal": 0.2735569505272713
-      },
-      "dixon_coles": {
-        "score": "1-1",
-        "exact": 0.13733102959144095,
-        "draw": 0.29195941353751537,
-        "btts": 0.4703610647327119,
-        "mt1": 0.2702728705991641,
-        "mt2": 0.43590082472068786,
-        "egal": 0.2938263046801482
-      }
-    },
-    {
-      "div": "P1",
-      "pays": "Portugal",
-      "ligue": "PRIMEIRA LIGA",
-      "date": "2026-12-28",
-      "heure": "18:45",
-      "dom": "Gil Vicente",
-      "ext": "Arouca",
-      "poisson": {
-        "score": "0-0",
-        "exact": 0.1885482794581305,
-        "draw": 0.3426443919977737,
-        "btts": 0.31714561529353114,
-        "mt1": 0.231958738233782,
-        "mt2": 0.4319321580593181,
-        "egal": 0.3361091037068998
-      },
-      "dixon_coles": {
-        "score": "0-0",
-        "exact": 0.20283997753970856,
-        "draw": 0.37122778816092983,
-        "btts": 0.3314373133751092,
-        "mt1": 0.22293528089911221,
-        "mt2": 0.41984619399288153,
-        "egal": 0.35721852510800617
-      }
-    },
-    {
-      "div": "P1",
-      "pays": "Portugal",
-      "ligue": "PRIMEIRA LIGA",
-      "date": "2026-12-28",
-      "heure": "20:45",
-      "dom": "Porto",
-      "ext": "Nacional",
-      "poisson": {
-        "score": "2-0",
-        "exact": 0.14621840729205254,
-        "draw": 0.15363390127769777,
-        "btts": 0.40166865652953343,
-        "mt1": 0.3774368778706564,
-        "mt2": 0.3774368778706564,
-        "egal": 0.24512624425868512
-      },
-      "dixon_coles": {
-        "score": "2-0",
-        "exact": 0.14621840729205254,
-        "draw": 0.16953146230364036,
-        "btts": 0.40961743704250475,
-        "mt1": 0.371475292485928,
-        "mt2": 0.371475292485928,
-        "egal": 0.2570494150281418
+        "exact": 0.10952012475606313,
+        "draw": 0.24568333508335963,
+        "btts": 0.6507207337887896,
+        "mt1": 0.29635574626265393,
+        "mt2": 0.46131427641871225,
+        "egal": 0.2423299773186322
       }
     }
   ],
   "coupons": [
     [
       {
-        "date": "28/12/2026",
-        "dom": "Carlisle",
-        "ext": "Hartlepool",
+        "date": "29/12/2026",
+        "dom": "Forest Green",
+        "ext": "Solihull",
         "div": "EC",
         "marche": "Les deux équipes marquent — Oui",
-        "prob": 0.7150394322691709,
+        "prob": 0.7264613759330936,
         "cle": "btts",
         "loi": "Dixon-Coles",
         "marche_id": "btts"
       },
       {
-        "date": "28/12/2026",
-        "dom": "Woking",
-        "ext": "Yeovil",
+        "date": "29/12/2026",
+        "dom": "Wealdstone",
+        "ext": "Eastleigh",
         "div": "EC",
         "marche": "Les deux équipes marquent — Oui",
-        "prob": 0.6722904199985147,
-        "cle": "btts",
-        "loi": "Poisson",
-        "marche_id": "btts"
-      },
-      {
-        "date": "28/12/2026",
-        "dom": "Halifax",
-        "ext": "Scunthorpe",
-        "div": "EC",
-        "marche": "2e mi-temps avec plus de buts",
-        "prob": 0.5498140549106658,
-        "cle": "mt2",
-        "loi": "Poisson",
-        "marche_id": "mt"
-      },
-      {
-        "date": "28/12/2026",
-        "dom": "Fylde",
-        "ext": "Gateshead",
-        "div": "EC",
-        "marche": "2e mi-temps avec plus de buts",
-        "prob": 0.5221158333789776,
-        "cle": "mt2",
-        "loi": "Dixon-Coles",
-        "marche_id": "mt"
-      },
-      {
-        "date": "28/12/2026",
-        "dom": "Gil Vicente",
-        "ext": "Arouca",
-        "div": "P1",
-        "marche": "Match nul — Oui",
-        "prob": 0.37122778816092983,
-        "cle": "draw",
-        "loi": "Dixon-Coles",
-        "marche_id": "draw"
-      }
-    ],
-    [
-      {
-        "date": "28/12/2026",
-        "dom": "Altrincham",
-        "ext": "Barrow",
-        "div": "EC",
-        "marche": "Les deux équipes marquent — Oui",
-        "prob": 0.5950158534284526,
-        "cle": "btts",
-        "loi": "Dixon-Coles",
-        "marche_id": "btts"
-      },
-      {
-        "date": "28/12/2026",
-        "dom": "Sutton",
-        "ext": "Southend",
-        "div": "EC",
-        "marche": "Les deux équipes marquent — Oui",
-        "prob": 0.5563847246557196,
+        "prob": 0.6398673880922426,
         "cle": "btts",
         "loi": "Poisson",
         "marche_id": "btts"
       },
       {
-        "date": "28/12/2026",
-        "dom": "Maritimo",
-        "ext": "Sp Braga",
-        "div": "P1",
-        "marche": "2e mi-temps avec plus de buts",
-        "prob": 0.44702785251771016,
-        "cle": "mt2",
+        "date": "29/12/2026",
+        "dom": "Boston Utd",
+        "ext": "Harrogate",
+        "div": "EC",
+        "marche": "1re mi-temps avec plus de buts",
+        "prob": 0.3965715977092567,
+        "cle": "mt1",
         "loi": "Poisson",
         "marche_id": "mt"
-      },
-      {
-        "date": "28/12/2026",
-        "dom": "Hornchurch",
-        "ext": "Boreham Wood",
-        "div": "EC",
-        "marche": "2e mi-temps avec plus de buts",
-        "prob": 0.39797622970185864,
-        "cle": "mt2",
-        "loi": "Dixon-Coles",
-        "marche_id": "mt"
-      },
-      {
-        "date": "28/12/2026",
-        "dom": "Tamworth",
-        "ext": "Kidderminster",
-        "div": "EC",
-        "marche": "Match nul — Oui",
-        "prob": 0.2921443045287323,
-        "cle": "draw",
-        "loi": "Dixon-Coles",
-        "marche_id": "draw"
-      }
-    ],
-    [
-      {
-        "date": "28/12/2026",
-        "dom": "Worthing",
-        "ext": "Aldershot",
-        "div": "EC",
-        "marche": "Les deux équipes marquent — Oui",
-        "prob": 0.5176526679056757,
-        "cle": "btts",
-        "loi": "Dixon-Coles",
-        "marche_id": "btts"
-      },
-      {
-        "date": "28/12/2026",
-        "dom": "Porto",
-        "ext": "Nacional",
-        "div": "P1",
-        "marche": "Les deux équipes marquent — Oui",
-        "prob": 0.40166865652953343,
-        "cle": "btts",
-        "loi": "Poisson",
-        "marche_id": "btts"
       }
     ]
   ],
